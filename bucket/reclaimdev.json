@@ -1,0 +1,33 @@
+{
+    "version": "0.1.0",
+    "description": "Find and reclaim disk space used by WSL and Docker disks, package caches and node_modules",
+    "homepage": "https://github.com/Mayanknishad9/reclaimdev",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.0/reclaimdev_v0.1.0_windows_amd64.exe#/reclaimdev.exe",
+            "hash": "8b31c5397248227aada67c186d4b1af5dc2fcef8b4270b4a14aa44e091f40ac2"
+        },
+        "arm64": {
+            "url": "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.0/reclaimdev_v0.1.0_windows_arm64.exe#/reclaimdev.exe",
+            "hash": "57a7d03cdcb9697be86bacc852ff59a5f0b135c1ff00391bbdd012ce284f4caf"
+        }
+    },
+    "bin": "reclaimdev.exe",
+    "checkver": {
+        "github": "https://github.com/Mayanknishad9/reclaimdev"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Mayanknishad9/reclaimdev/releases/download/v$version/reclaimdev_v$version_windows_amd64.exe#/reclaimdev.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/Mayanknishad9/reclaimdev/releases/download/v$version/reclaimdev_v$version_windows_arm64.exe#/reclaimdev.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
