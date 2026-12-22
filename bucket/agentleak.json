@@ -1,16 +1,16 @@
 {
-    "version": "0.3.2",
+    "version": "0.4.0",
     "description": "Find the API keys and passwords AI coding agents saved in their session logs, and redact them",
     "homepage": "https://github.com/Mayanknishad9/agentleak",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mayanknishad9/agentleak/releases/download/v0.3.2/agentleak_windows_amd64.exe#/agentleak.exe",
-            "hash": "a54c4510ca919be675689c88a69d8194aebc262f29dad2770b247c6d927a4974"
+            "url": "https://github.com/Mayanknishad9/agentleak/releases/download/v0.4.0/agentleak_windows_amd64.exe#/agentleak.exe",
+            "hash": "b8050a202f2483d7258e0048f1d3070b8ec172347adcdefcb5a6b52372a9bf28"
         },
         "arm64": {
-            "url": "https://github.com/Mayanknishad9/agentleak/releases/download/v0.3.2/agentleak_windows_arm64.exe#/agentleak.exe",
-            "hash": "d31675f049320054caf7e44eabf44ca08c68e657e1513efc55735b0e406ac77c"
+            "url": "https://github.com/Mayanknishad9/agentleak/releases/download/v0.4.0/agentleak_windows_arm64.exe#/agentleak.exe",
+            "hash": "8911410df40ba351e247a825213eac77b518e13316ee3d44068dd3305dd0bb9f"
         }
     },
     "bin": "agentleak.exe",
